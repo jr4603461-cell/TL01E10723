@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">TL01E10723</string>
+    <string name="hint_pais">País</string>
+    <string name="hint_nombre">Nombre Completo</string>
+    <string name="hint_telefono">Teléfono</string>
+    <string name="hint_nota">Nota</string>
+    <string name="btn_guardar">Guardar Contacto</string>
+    <string name="btn_ver_lista">Contactos Guardados</string>
+    <string name="header_title">Registro de Contactos</string>
+</resources>
